@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+</head>
+<body>
+  <header>
+    <h1>Task Managment</h1>
+    <figure>
+      <img src="image/profile.png" alt="profile" 
+    height"50px" width="50px">
+    <figcaption>Nebil 2026</figcaption>
+    </figure>
+    <nav>
+      <ul>
+        <li><a href="about.html" target="_blank">about</a></li>
+        <li><a href="Tasks.html" target="_blank">My Tasks</a></li>
+        <li><a href="catagories.html" target="_blank">Catagories</a></li>
+        <li><a href="contact.html" target="_blank">contact</a></li>
+      </ul>
+    </nav>
+    <!-- _blank means open the the link in new tab -->
+  </header>
+  <main>
+    <section>
+    <h3>overview of your task</h3>
+    <ul>
+      <li>Tolat Task: 15</li>
+      <li>Completed Task: 10</li>
+      <li>Pending Task: 3</li>
+      <li>Overdue Task: 2</li>
+    </ul>
+    </section>
+    <section>
+      <h3>Task creation form</h3>
+      <form action="index.html" method="post">
+        <fieldset>
+          <legend>Task Details</legend>
+          <label for="task">Task Name:</label>
+          <input type="text" id="task" name="task" required>
+          <br><br>
+          <label for="description">Description:</label>
+          <textarea id="description" name="description" required>
+            write about the task
+          </textarea>
+          <br><br>
+          <label for="date">Date:</label>
+          <input type="number" id="date" name="date" required>
+        </fieldset>
+        <fieldset>
+          <legend>Manage the Task</legend>
+          <label for="priority">priority:</label>
+          <select id="priority" name="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+          </select>
+          <br><br>
+          <label for="catagory">catagory:</label>
+          <select id="catagory" name="catagory">
+            <option>personal</option>
+            <option>educational</option>
+            <option>work</option>
+            <option>health</option>
+            <option>other</option>
+          </select>
+          <br><br>
+          <label for="status">status:</label>
+          <select id="status" name="status">
+            <option>pending</option>
+            <option>in progress</option>
+            <option>completed</option>
+          </select>
+          <br><br>
+          <label for="reminder">reminder:</label>
+          <input type="checkbox" id="monday" name="reminder">
+          <label for="monday">monday</label>
+          <input type="checkbox" id="wedensday" name="reminder">
+          <label for="wedensday">wedensday</label>
+          <input type="checkbox" id="friday" name="reminder">
+          <label for="friday">friday</label>
+        </fieldset>
+        <input type="submit" value="Submit">
+        <input type="reset" value="reset">
+      </form>
+    </section>
+    <section>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>task title</th>
+            <th>description</th>
+            <th>date</th>
+            <th>priority</th>
+            <th>category</th>
+            <th>current status</th>
+            <th>edit and delete</th>
+          </tr>
+          <tr>
+            <td>push ups</td>
+            <td>up anddown</td>
+            <td>2026-01-01</td>
+            <td>High</td>
+            <td>personal</td>
+            <td><input type="checkbox" checked>completed</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>sit ups</td>
+            <td>for stomach</td>
+            <td>2026-01-02</td>
+            <td>High</td>
+            <td>personal</td>
+            <td><input type="checkbox" checked>completed</td>
+            <td>
+              <button>Edit</button>
+              <button>Delete</button>
+            </td>
+            <tr>
+              <td>runs</td>
+              <td>for health</td>
+              <td>2026-01-03</td>
+              <td>High</td>
+              <td>health</td>
+              <td><input type="checkbox" checked>pending</td>
+              <td>
+                <button>Edit</button>
+                <button>Delete</button>
+            </tr>
+            <tr>
+              <td>dig ups</td>
+              <td>for hand</td>
+              <td>2026-01-04</td>
+              <td>low</td>
+              <td>work</td>
+              <td><input type="checkbox" checked>in progress</td>
+              <td>
+                <button>Edit</button>
+                <button>Delete</button>
+            </tr>
+            <tr>
+              <td>study</td>
+              <td>for exams</td>
+              <td>2026-01-05</td>
+              <td>High</td>
+              <td>educational</td>
+              <td><input type="checkbox" checked>completed</td>
+              <td>
+                <button>Edit</button>
+                <button>Delete</button>
+            </tr>
+        </thead>
+      </table>
+    </section>
+    <section>
+      <h3>task catagories</h3>
+      <dl>
+        <dt><b>personal</b></dt>
+        <dd>Tasks related to personal development and well-being.</dd>
+        <dt><b>work</b></dt>
+        <dd>Tasks related to professional responsibilities.</dd>
+        <dt><b>educational</b></dt>
+        <dd>Tasks related to learning and education.</dd>
+        <dt><b>health</b></dt>
+        <dd>Tasks related to physical and mental health.</dd>
+        <dt><b>other</b></dt>
+        <dd>Other tasks that don't fit into the above categories.</dd>
+      </dl>
+    </section>
+    <section>
+      <h3>task searching and filtering</h3>
+      <form action="index.html" method="get">
+        <label for="search">Search:</label>
+        <input type="text" id="search" name="search">
+        <br><br>
+        <label for="filter">Filter by Category:</label>
+        <select id="filter" name="filter">
+          <option value="">All</option>
+          <option value="personal">Personal</option>
+          <option value="work">Work</option>
+          <option value="educational">Educational</option>
+          <option value="health">Health</option>
+          <option value="other">Other</option>
+        </select>
+        <br><br>
+        <label for="status">Filter by Status:</label>
+        <select id="status" name="status">
+          <option value="">All</option>
+          <option value="completed">Completed</option>
+          <option value="pending">Pending</option>
+          <option value="in progress">In Progress</option>
+        </select>
+        <br><br>
+        <input type="submit" value="Search">
+      </form>
+    </section>
+    <footer>
+      <p>nebil seyfedin contact through <a href="mailto:nebil.gentileman1928@gmail.com">email: nebil.seyfedin@example.com</a></p>
+      <p>&copy; 2023 Task Manager. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
