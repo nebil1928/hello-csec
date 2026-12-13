@@ -4,27 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Task Managment</h1>
+    <section class="head-section">
     <figure>
-      <img src="image/profile.png" alt="profile" 
+      <img src="assets/image/profile.png" alt="profile" 
     height"50px" width="50px">
     <figcaption>Nebil 2026</figcaption>
     </figure>
-    <nav>
-      <ul>
-        <li><a href="about.html" target="_blank">about</a></li>
-        <li><a href="Tasks.html" target="_blank">My Tasks</a></li>
-        <li><a href="catagories.html" target="_blank">Catagories</a></li>
-        <li><a href="contact.html" target="_blank">contact</a></li>
-      </ul>
-    </nav>
+    <div class="head-section-div">
+      <h1>Task Managment</h1>
+      <nav>
+        <ul>
+          <li><a href="about.html" target="_blank">about</a></li>
+          <li><a href="Tasks.html" target="_blank">My Tasks</a></li>
+          <li><a href="catagories.html" target="_blank">Catagories</a></li>
+          <li><a href="contact.html" target="_blank">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    </section>
     <!-- _blank means open the the link in new tab -->
   </header>
   <main>
-    <section>
+    <section class="main-section1">
     <h3>overview of your task</h3>
     <ul>
       <li>Tolat Task: 15</li>
@@ -33,10 +38,10 @@
       <li>Overdue Task: 2</li>
     </ul>
     </section>
-    <section>
+    <section class="main-section2">
       <h3>Task creation form</h3>
-      <form action="index.html" method="post">
-        <fieldset>
+      <form action="index.html" method="post" class="form1">
+        <fieldset class="form1-field1">
           <legend>Task Details</legend>
           <label for="task">Task Name:</label>
           <input type="text" id="task" name="task" required>
@@ -49,7 +54,7 @@
           <label for="date">Date:</label>
           <input type="number" id="date" name="date" required>
         </fieldset>
-        <fieldset>
+        <fieldset class="form1-field2">
           <legend>Manage the Task</legend>
           <label for="priority">priority:</label>
           <select id="priority" name="priority">
@@ -98,13 +103,14 @@
             <th>current status</th>
             <th>edit and delete</th>
           </tr>
+          </thead>
           <tr>
             <td>push ups</td>
             <td>up anddown</td>
             <td>2026-01-01</td>
             <td>High</td>
             <td>personal</td>
-            <td><input type="checkbox" checked>completed</td>
+            <td><span><input type="checkbox" checked>completed</span></td>
             <td>
               <button>Edit</button>
               <button>Delete</button>
@@ -154,10 +160,9 @@
                 <button>Edit</button>
                 <button>Delete</button>
             </tr>
-        </thead>
       </table>
     </section>
-    <section>
+    <section class="main-section3">
       <h3>task catagories</h3>
       <dl>
         <dt><b>personal</b></dt>
@@ -172,9 +177,9 @@
         <dd>Other tasks that don't fit into the above categories.</dd>
       </dl>
     </section>
-    <section>
+    <section class="main-section4">
       <h3>task searching and filtering</h3>
-      <form action="index.html" method="get">
+      <form action="index.html" method="get" class="form2">
         <label for="search">Search:</label>
         <input type="text" id="search" name="search">
         <br><br>
